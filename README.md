@@ -1,0 +1,2 @@
+# Projeto-de-um-aplicativo-mobile-de-contrata-o-e-demanda-de-servi-o
+O Worklyou é uma plataforma digital desenvolvida para conectar profissionais autônomos — como eletricistas, encanadores, faxineiras, técnicos de ar-condicionado, entre outros — a clientes que necessitam desses serviços de forma prática, rápida e confiável.  O sistema tem como objetivo central facilitar a interação entre prestadores de serviços 
